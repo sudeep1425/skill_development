@@ -17,6 +17,11 @@ print(name.lower()) #lower case
 print(name.capitalize()) #first letter capital
 
 
+#formatting string
+s = "My name is {} and I am {} years old.".format("Emily", 22)
+print(s)
+
+
 #multiline string
 a = """Lorem ipsum dolor sit amet,
 consectetur adipiscing elit,
@@ -44,7 +49,29 @@ print(new_message)
 
 #word splitting
 text = "Python is very useful"
-
 words = text.split()
-
 print(words)
+
+#strip() removes leading and trailing spaces from a string
+name = "   Sudeep   "
+print(name.strip())
+
+
+
+#operators
+a = 15
+b = 4
+
+print("Addition:", a + b)  
+
+print("Subtraction:", a - b) 
+
+print("Multiplication:", a * b)  
+
+print("Division:", a / b) 
+
+print("Floor Division:", a // b)  
+
+print("Modulus:", a % b) 
+
+print("Exponentiation:", a ** b)
