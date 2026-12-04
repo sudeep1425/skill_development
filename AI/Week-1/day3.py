@@ -74,3 +74,20 @@ for i in range(2,51,2):
     print(i,end = " ")
 
 
+day = input("Enter a day of the week: ")
+match day:
+    case "monday":
+        print("today is monday")
+    case "tuesday":
+        print("today is tuesday")
+    case "wednesday":
+        print("today is wednesday")
+    case "thursday":
+        print("today is thursday")
+    case "friday":
+        print("today is friday")
+    case "saturday":
+        print("today is saturday")
+    case "sunday":
+        print("today is sunday")
+    
