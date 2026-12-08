@@ -135,3 +135,21 @@ except ValueError:
     print("Not Valid")
 except ZeroDivisionError:
     print("Zero has no inverse")
+
+
+
+##Multiple exceptions can be handled in a single except block by using parentheses to group the exception types.
+    a = ["10", "twenty", 30]
+try:
+    # 'twenty' cannot be converted to int
+    total = int(a[0]) + int(a[1])  
+    
+except (ValueError, TypeError) as e:
+    print("Error", e)
+    
+except IndexError:
+    print("Index out of range.")
+
+
+
+

@@ -38,3 +38,18 @@ class Dog:
 dog1 = Dog("Buddy", 3)
 print(dog1.name) 
 print(dog1.species)
+
+
+
+# the four pillars of OOP are:
+# 1. Encapsulation - encapsulation is the bundling of data (attributes) and methods (functions) within a class,
+#                    restricting access to some components to control interactions.
+
+# 2. Abstraction -   abstraction hides the internal implementation details while exposing only the necessary functionality.
+
+# 3. Inheritance -   inheritance allows a class (child class) to acquire properties and methods of another class (parent class).
+
+# 4. Polymorphism -  polymorphism means "same operation, different behavior." 
+#                    It allows functions or methods with the same name to work differently depending on the type of object they are acting upon.
+
+

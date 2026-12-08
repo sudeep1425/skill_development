@@ -90,4 +90,5 @@ match day:
         print("today is saturday")
     case "sunday":
         print("today is sunday")
-    
+    case _:
+        print("Invalid day of the week")

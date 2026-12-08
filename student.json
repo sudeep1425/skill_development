@@ -1,0 +1,30 @@
+[
+    {
+        "name": "sudeep",
+        "roll": "19",
+        "marks": [
+            57,
+            86,
+            87,
+            56
+        ],
+        "total": 286,
+        "percentage": 71.5,
+        "grade": "C",
+        "status": "Pass"
+    },
+    {
+        "name": "ram",
+        "roll": "42",
+        "marks": [
+            76,
+            545,
+            68,
+            56
+        ],
+        "total": 745,
+        "percentage": 186.25,
+        "grade": "A",
+        "status": "Pass"
+    }
+]
