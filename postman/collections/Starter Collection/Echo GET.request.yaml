@@ -1,0 +1,15 @@
+$kind: http-request
+name: Echo GET
+method: GET
+url: '{{base_url}}/get?hello=postman'
+order: 1000
+queryParams:
+  - key: hello
+    value: postman
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      pm.test("Status code is 200", function () {
+        pm.response.to.have.status(200);
+      });
