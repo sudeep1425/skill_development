@@ -51,10 +51,10 @@ for names in data:
     print("city : " ,names["address"]["city"])
     print(names["company"]["name"])
 
+
+
 # Exercise 3 — Fetch a particular user
 # Use this endpoint:
-
-
 # https://jsonplaceholder.typicode.com/users/1
 # - Fetch user ID 1.
 # - Print the name.
