@@ -54,15 +54,16 @@ for names in data:
 # Exercise 3 — Fetch a particular user
 # Use this endpoint:
 
+
 # https://jsonplaceholder.typicode.com/users/1
 # - Fetch user ID 1.
 # - Print the name.
 # - Print the email.
 # - Print the phone number.
 # - Print the website.
-
-
 url = "https://jsonplaceholder.typicode.com/users"
 response = requests.get(url)
 data = response.json()
-print(data[0])
+print(data[0])#this produce all at once, we can also print them seperatley
+
+
